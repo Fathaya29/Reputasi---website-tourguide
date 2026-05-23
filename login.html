@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TourGuide ID | Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#bec8d2",
+                    "on-surface-variant": "#3e4850",
+                    "on-tertiary-container": "#003b26",
+                    "primary-fixed": "#c9e6ff",
+                    "surface": "#f8f9ff",
+                    "surface-container-highest": "#d3e4fe",
+                    "inverse-primary": "#89ceff",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#006591",
+                    "surface-container-low": "#eff4ff",
+                    "error": "#ba1a1a",
+                    "on-background": "#0b1c30",
+                    "on-error": "#ffffff",
+                    "background": "#f8f9ff",
+                    "primary": "#006591",
+                    "inverse-on-surface": "#eaf1ff",
+                    "inverse-surface": "#213145",
+                    "outline": "#6e7881",
+                    "on-secondary-fixed-variant": "#653e00",
+                    "on-secondary-container": "#684000",
+                    "surface-bright": "#f8f9ff",
+                    "primary-fixed-dim": "#89ceff",
+                    "secondary-container": "#fea619",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#ffddb8",
+                    "tertiary-fixed-dim": "#4ffbbe",
+                    "secondary": "#855300",
+                    "on-primary-fixed": "#001e2f",
+                    "surface-dim": "#cbdbf5",
+                    "secondary-fixed-dim": "#ffb95f",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#003751",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#d3e4fe",
+                    "on-primary-fixed-variant": "#004c6e",
+                    "surface-container-high": "#dce9ff",
+                    "tertiary-container": "#00b17b",
+                    "on-secondary-fixed": "#2a1700",
+                    "error-container": "#ffdad6",
+                    "on-surface": "#0b1c30"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "margin-desktop": "40px",
+                    "gutter-mobile": "16px",
+                    "gutter-desktop": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-xl": ["Montserrat"],
+                    "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<nav class="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-md">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop h-20">
+<div class="text-headline-md font-headline-lg text-primary tracking-tight">TourGuide ID</div>
+<div class="hidden md:flex items-center gap-gutter-desktop">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="beranda.html">Beranda</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="destinasi.html">Destinasi</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="paket-trip.html">Paket Trip</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="cari-guide.html">Tour Guide</a>
+</div>
+<a class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary text-on-primary font-label-md hover:opacity-90 transition-opacity" href="login.html">
+<span class="material-symbols-outlined">login</span>
+<span>Masuk</span>
+</a>
+</div>
+</nav>
+<main class="relative min-h-screen pt-20">
+<section class="relative min-h-[calc(100vh-80px)] overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1920');"></div>
+<div class="absolute inset-0 bg-black/60"></div>
+<div class="relative z-10 flex min-h-[calc(100vh-80px)] items-center justify-center px-margin-mobile md:px-margin-desktop">
+<div class="w-full max-w-4xl">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+<div class="text-white">
+<h1 class="text-4xl md:text-5xl font-headline-xl font-bold mb-6">Masuk ke TourGuide ID</h1>
+<p class="text-body-lg max-w-xl text-white/80 mb-8">Akses pemesanan, profil, dan layanan khusus Anda. Masuk sekarang untuk mulai merencanakan perjalanan impian di seluruh Indonesia.</p>
+<a href="beranda.html" class="inline-flex items-center gap-2 px-6 py-3 bg-white text-primary rounded-full font-semibold hover:bg-white/90 transition">Kembali ke Beranda</a>
+</div>
+<div class="bg-white/95 rounded-[36px] shadow-2xl p-10 backdrop-blur-xl">
+<form id="landing-login-form" class="space-y-5">
+<div>
+<label class="block text-sm font-semibold text-slate-700 mb-2">Email</label>
+<input type="email" name="email" required class="w-full border border-slate-200 rounded-3xl px-5 py-4 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none" placeholder="email@contoh.com"/>
+</div>
+<div>
+<label class="block text-sm font-semibold text-slate-700 mb-2">Password</label>
+<input type="password" name="password" required class="w-full border border-slate-200 rounded-3xl px-5 py-4 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none" placeholder="Masukkan password"/>
+</div>
+<div id="landing-login-error" class="text-red-500 text-sm hidden"></div>
+<button type="submit" class="w-full px-6 py-4 bg-primary text-white rounded-3xl text-base font-semibold hover:opacity-90 transition">Masuk Sekarang</button>
+<p class="text-center text-slate-500">Belum punya akun? <a href="register.html" class="text-primary font-semibold">Daftar sekarang</a></p>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<script src="assets/js/app.js?v=5"></script>
+</body>
+</html>

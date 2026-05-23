@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Admin Dashboard - TourGuide ID</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+<!-- Tailwind Config Verbatim -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#bec8d2",
+                    "on-surface-variant": "#3e4850",
+                    "on-tertiary-container": "#003b26",
+                    "primary-fixed": "#c9e6ff",
+                    "surface": "#f8f9ff",
+                    "surface-container-highest": "#d3e4fe",
+                    "inverse-primary": "#89ceff",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#006591",
+                    "surface-container-low": "#eff4ff",
+                    "error": "#ba1a1a",
+                    "on-background": "#0b1c30",
+                    "on-error": "#ffffff",
+                    "background": "#f8f9ff",
+                    "primary": "#006591",
+                    "inverse-on-surface": "#eaf1ff",
+                    "inverse-surface": "#213145",
+                    "outline": "#6e7881",
+                    "on-secondary-fixed-variant": "#653e00",
+                    "on-secondary-container": "#684000",
+                    "surface-bright": "#f8f9ff",
+                    "primary-fixed-dim": "#89ceff",
+                    "secondary-container": "#fea619",
+                    "on-tertiary-fixed": "#002113",
+                    "primary-container": "#0ea5e9",
+                    "surface-container": "#e5eeff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#ffddb8",
+                    "tertiary-fixed": "#6ffbbe",
+                    "secondary": "#855300",
+                    "on-primary-fixed": "#001e2f",
+                    "surface-dim": "#cbdbf5",
+                    "secondary-fixed-dim": "#ffb95f",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#003751",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#d3e4fe",
+                    "on-primary-fixed-variant": "#004c6e",
+                    "surface-container-high": "#dce9ff",
+                    "tertiary-container": "#00b17b",
+                    "on-secondary-fixed": "#2a1700",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "tertiary": "#006c49",
+                    "on-surface": "#0b1c30"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "margin-desktop": "40px",
+                    "gutter-mobile": "16px",
+                    "gutter-desktop": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-xl": ["Montserrat"],
+                    "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex">
+<!-- Sidebar Navigation -->
+<aside class="w-72 bg-surface-container-lowest border-r border-outline-variant flex-col hidden md:flex h-screen sticky top-0">
+<div class="px-8 py-10">
+<h1 class="text-headline-md font-headline-lg text-primary tracking-tight">TourGuide ID</h1>
+<p class="text-label-sm text-outline mt-1 uppercase tracking-widest">Admin Control</p>
+</div>
+<nav class="flex-1 px-4 space-y-2">
+<!-- Dashboard -->
+<a class="nav-link flex items-center gap-4 px-4 py-3 bg-primary-container text-on-primary-container rounded-xl font-body-md group transition-all duration-200" href="#" data-target="dashboard">
+<span class="material-symbols-outlined" data-icon="dashboard" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-bold">Dashboard</span>
+</a>
+<!-- Kelola Guide -->
+<a class="nav-link flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl font-body-md transition-all duration-200" href="#" data-target="guides">
+<span class="material-symbols-outlined" data-icon="person_search">person_search</span>
+<span>Kelola Guide</span>
+</a>
+<!-- Kelola Paket -->
+<a class="nav-link flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl font-body-md transition-all duration-200" href="#" data-target="packages">
+<span class="material-symbols-outlined" data-icon="receipt_long">receipt_long</span>
+<span>Kelola Paket</span>
+</a>
+<!-- Laporan Penjualan -->
+<a class="nav-link flex items-center gap-4 px-4 py-3 text-on-surface-variant hover:bg-surface-container-high rounded-xl font-body-md transition-all duration-200" href="#" data-target="sales">
+<span class="material-symbols-outlined" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span>Laporan Penjualan</span>
+</a>
+</nav>
+<!-- Sidebar Footer: Admin Profile + Logout -->
+<div class="p-6 mt-auto space-y-3">
+<div class="flex items-center gap-3 p-4 bg-surface-container rounded-2xl">
+<div class="w-10 h-10 rounded-full overflow-hidden border-2 border-primary">
+<img alt="Admin Profile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWxmdZKNuwfjT1DpjXozWR4dk4ngN4JpZSNib_lm4BavQx_ApjO-6xDkSdEkvGwqvak1EYD3SO84fkC0Xm8aTz0-6pRREdzfcech6ytSTg_GRCnK80GvzSH2aVkJDGcMf3-hzdHqHYlhF5ehDZNcdHX1LTofS03E73IfSPUJYErwVHuBz1aeTE4_-aUiLtUmN3nJnWIHWIa3EJh9zMZu1E2AGQMAkFdxZRyrKgG4mazQTWey5YK0hyFDY0ZcuMojuQsRnk8lAtJite"/>
+</div>
+<div>
+<p class="text-label-md font-bold text-on-surface">Admin Utama</p>
+<p class="text-label-sm text-outline">Verified Access</p>
+</div>
+</div>
+<button id="logout-btn" class="w-full flex items-center justify-center gap-2 px-4 py-2.5 text-error hover:bg-error-container/20 rounded-xl font-label-md transition-colors">
+<span class="material-symbols-outlined text-[18px]">logout</span>
+<span>Keluar</span>
+</button>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 min-w-0 overflow-y-auto">
+<!-- Header -->
+<header class="h-24 px-margin-mobile md:px-margin-desktop flex items-center justify-between sticky top-0 z-10 glass-card">
+<div>
+<h2 id="header-title" class="text-headline-md font-headline-md text-on-surface">Dashboard</h2>
+<p class="text-body-sm text-on-surface-variant">Overview harian sistem Anda.</p>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-container-high hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="notifications">notifications</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant mx-2"></div>
+<button onclick="showPackageModal()" class="flex items-center gap-2 bg-primary px-6 py-2.5 rounded-xl text-white font-label-md hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+                    Tambah Paket Baru
+                </button>
+</div>
+</header>
+<div class="p-margin-mobile md:p-margin-desktop space-y-gutter-desktop">
+
+<!-- ============================== -->
+<!-- SECTION: DASHBOARD             -->
+<!-- ============================== -->
+<div id="section-dashboard" class="admin-section space-y-gutter-desktop">
+<!-- Quick Stats Grid (dynamically replaced by admin.js) -->
+<section id="stats-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-desktop">
+<!-- Total Guides -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="travel_explore">travel_explore</span>
+</div>
+<span class="text-label-sm text-tertiary font-bold bg-tertiary-fixed/30 px-2 py-1 rounded">+12%</span>
+</div>
+<div>
+<p class="text-label-md text-on-surface-variant">Total Guides</p>
+<p class="text-headline-md font-headline-lg">—</p>
+</div>
+</div>
+<!-- Total Users -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="groups">groups</span>
+</div>
+<span class="text-label-sm text-tertiary font-bold bg-tertiary-fixed/30 px-2 py-1 rounded">+5%</span>
+</div>
+<div>
+<p class="text-label-md text-on-surface-variant">Total Users</p>
+<p class="text-headline-md font-headline-lg">—</p>
+</div>
+</div>
+<!-- Monthly Revenue -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="payments">payments</span>
+</div>
+<span class="text-label-sm text-tertiary font-bold bg-tertiary-fixed/30 px-2 py-1 rounded">+24%</span>
+</div>
+<div>
+<p class="text-label-md text-on-surface-variant">Pendapatan Bulan Ini</p>
+<p class="text-headline-md font-headline-lg">—</p>
+</div>
+</div>
+<!-- Active Bookings -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed-dim/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="event_available">event_available</span>
+</div>
+<span class="text-label-sm text-error font-bold bg-error-container/50 px-2 py-1 rounded">-2%</span>
+</div>
+<div>
+<p class="text-label-md text-on-surface-variant">Active Bookings</p>
+<p class="text-headline-md font-headline-lg">—</p>
+</div>
+</div>
+</section>
+
+<!-- Recent Activities Table -->
+<section id="recent-activities" class="bg-surface-container-lowest rounded-2xl border border-outline-variant/30 overflow-hidden shadow-sm">
+<div class="px-8 py-6 border-b border-outline-variant/20 flex items-center justify-between">
+<div>
+<h3 class="text-headline-md font-headline-md">Aktivitas Terbaru</h3>
+<p class="text-body-sm text-on-surface-variant">Pantau pendaftaran dan transaksi terkini.</p>
+</div>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-8 py-4 font-label-md text-on-surface-variant">Entitas</th>
+<th class="px-8 py-4 font-label-md text-on-surface-variant">Tipe Aktivitas</th>
+<th class="px-8 py-4 font-label-md text-on-surface-variant">Waktu</th>
+<th class="px-8 py-4 font-label-md text-on-surface-variant">Jumlah</th>
+<th class="px-8 py-4 font-label-md text-on-surface-variant">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<tr>
+<td colspan="5" class="px-8 py-10 text-center text-on-surface-variant">Memuat aktivitas terbaru...</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+<!-- ============================== -->
+<!-- SECTION: KELOLA GUIDE          -->
+<!-- ============================== -->
+<div id="section-guides" class="admin-section hidden space-y-gutter-desktop">
+<div class="flex items-center justify-between mb-2">
+<div>
+<h3 class="text-headline-md font-headline-md">Verifikasi Pendaftaran Guide</h3>
+<p class="text-body-sm text-on-surface-variant">Setujui atau tolak pendaftaran tour guide baru.</p>
+</div>
+</div>
+<div id="pending-guides-list" class="space-y-4">
+<div class="text-center text-on-surface-variant py-10">Memuat data pendaftaran guide...</div>
+</div>
+</div>
+
+<!-- ============================== -->
+<!-- SECTION: KELOLA PAKET          -->
+<!-- ============================== -->
+<div id="section-packages" class="admin-section hidden space-y-gutter-desktop">
+<div class="flex items-center justify-between mb-2">
+<div>
+<h3 class="text-headline-md font-headline-md">Manajemen Paket Trip</h3>
+<p class="text-body-sm text-on-surface-variant">Tambah, edit, atau hapus paket trip yang tersedia.</p>
+</div>
+<button onclick="showPackageModal()" class="flex items-center gap-2 bg-primary px-5 py-2.5 rounded-xl text-white font-label-md hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-[18px]">add</span>
+Tambah Paket
+</button>
+</div>
+<div id="admin-packages-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-desktop">
+<div class="col-span-full text-center text-on-surface-variant py-10">Memuat paket trip...</div>
+</div>
+</div>
+
+<!-- ============================== -->
+<!-- SECTION: LAPORAN PENJUALAN     -->
+<!-- ============================== -->
+<div id="section-sales" class="admin-section hidden space-y-gutter-desktop">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-2">
+<div>
+<h3 class="text-headline-md font-headline-md">Laporan Penjualan Tiket</h3>
+<p class="text-body-sm text-on-surface-variant">Lihat data transaksi dan pendapatan per tanggal.</p>
+</div>
+<div class="flex items-center gap-3">
+<label class="text-label-md text-on-surface-variant">Tanggal:</label>
+<input type="date" id="sales-date" class="border border-outline-variant rounded-xl px-4 py-2 focus:ring-2 focus:ring-primary focus:border-primary outline-none text-label-md">
+</div>
+</div>
+<!-- Sales Summary Cards -->
+<div id="sales-summary" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-desktop">
+<div class="col-span-full text-center text-on-surface-variant py-6">Pilih tanggal untuk melihat laporan penjualan.</div>
+</div>
+<!-- Sales Detail Table -->
+<section class="bg-surface-container-lowest rounded-2xl border border-outline-variant/30 overflow-hidden shadow-sm">
+<div class="px-8 py-6 border-b border-outline-variant/20">
+<h4 class="text-headline-md font-headline-md">Detail Transaksi</h4>
+</div>
+<div class="overflow-x-auto">
+<table id="sales-table" class="w-full text-left">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-6 py-4 font-label-md text-on-surface-variant">Waktu</th>
+<th class="px-6 py-4 font-label-md text-on-surface-variant">Kode Booking</th>
+<th class="px-6 py-4 font-label-md text-on-surface-variant">Paket</th>
+<th class="px-6 py-4 font-label-md text-on-surface-variant">Pengguna</th>
+<th class="px-6 py-4 font-label-md text-on-surface-variant text-center">Peserta</th>
+<th class="px-6 py-4 font-label-md text-on-surface-variant text-right">Total</th>
+<th class="px-6 py-4 font-label-md text-on-surface-variant text-center">Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20">
+<tr>
+<td colspan="7" class="px-6 py-10 text-center text-on-surface-variant">Pilih tanggal untuk melihat transaksi.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+</div>
+<!-- Footer (Simplified for Admin Dashboard) -->
+<footer class="mt-12 bg-surface-container-highest/50 py-8 px-margin-desktop border-t border-outline-variant/20">
+<div class="max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-label-sm text-on-surface-variant">© 2024 TourGuide ID. Indonesia's Premier Professional Connector.</p>
+<div class="flex gap-6">
+<a class="text-label-sm text-on-surface-variant hover:text-primary" href="#">Panduan Admin</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary" href="#">Syarat &amp; Ketentuan</a>
+<a class="text-label-sm text-on-surface-variant hover:text-primary" href="#">Dukungan Teknis</a>
+</div>
+</div>
+</footer>
+</main>
+<script src="assets/js/app.js?v=5"></script>
+<script src="assets/js/admin.js?v=2"></script>
+</body></html>

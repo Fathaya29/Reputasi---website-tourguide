@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html class="light" lang="id">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Beranda - TourGuide ID</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#006591",
+                        "secondary": "#855300",
+                        "error": "#ba1a1a",
+                        "background": "#f8f9ff",
+                        "surface": "#f8f9ff",
+                        "on-surface": "#0b1c30",
+                        "on-surface-variant": "#3e4850",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased">
+
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-on-background/80 backdrop-blur-md shadow-sm">
+    <div class="flex justify-between items-center max-w-6xl mx-auto px-6 h-20">
+        <div class="text-2xl font-bold text-primary">TourGuide ID</div>
+        <div class="hidden md:flex items-center space-x-8">
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="home.html">Beranda</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="destinasi.html">Destinasi</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="paket-trip.html">Paket Trip</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="cari-guide.html">Tour Guide</a>
+        </div>
+        <button data-auth-login class="px-4 py-2 bg-primary text-white rounded-full font-semibold hover:opacity-90">
+            Masuk
+        </button>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative min-h-screen pt-20 overflow-hidden">
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&q=80&w=1200');""></div>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/50 to-black/60"></div>
+    
+    <div class="relative z-10 flex min-h-[calc(100vh-80px)] items-center justify-center px-6">
+        <div class="w-full max-w-3xl text-center text-white">
+            <h1 class="text-4xl md:text-5xl font-bold mb-6">Jelajahi Keindahan Indonesia</h1>
+            <p class="text-lg max-w-2xl mx-auto mb-8 opacity-90">Temukan destinasi impian dan tour guide profesional untuk pengalaman perjalanan yang tak terlupakan.</p>
+            
+            <div class="glass-card rounded-3xl p-6 max-w-2xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                    <input type="text" placeholder="Cari destinasi..." class="rounded-2xl border-none px-4 py-3 focus:ring-2 focus:ring-primary outline-none w-full"/>
+                    <button class="px-6 py-3 bg-primary text-white rounded-2xl font-semibold hover:opacity-90">Cari Sekarang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Destinations Section -->
+<section class="py-20 px-6 max-w-6xl mx-auto">
+    <div class="mb-12">
+        <h2 class="text-3xl font-bold text-on-surface mb-2">Destinasi Populer</h2>
+        <p class="text-on-surface-variant">Jelajahi destinasi terbaik di Indonesia dengan panduan lokal profesional</p>
+    </div>
+    <div id="destinations-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="rounded-2xl overflow-hidden shadow-md bg-gray-200 animate-pulse h-48"></div>
+        <div class="rounded-2xl overflow-hidden shadow-md bg-gray-200 animate-pulse h-48"></div>
+        <div class="rounded-2xl overflow-hidden shadow-md bg-gray-200 animate-pulse h-48"></div>
+    </div>
+</section>
+
+<!-- Tour Guides Section -->
+<section class="py-20 px-6 max-w-6xl mx-auto bg-gray-50">
+    <div class="mb-12">
+        <h2 class="text-3xl font-bold text-on-surface mb-2">Tour Guide Terbaik</h2>
+        <p class="text-on-surface-variant">Temui para ahli lokal yang siap membuat perjalanan Anda berkesan</p>
+    </div>
+    <div id="guides-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="rounded-2xl overflow-hidden shadow-md bg-white animate-pulse h-64"></div>
+        <div class="rounded-2xl overflow-hidden shadow-md bg-white animate-pulse h-64"></div>
+        <div class="rounded-2xl overflow-hidden shadow-md bg-white animate-pulse h-64"></div>
+        <div class="rounded-2xl overflow-hidden shadow-md bg-white animate-pulse h-64"></div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-100 mt-24">
+    <div class="max-w-6xl mx-auto px-6 py-12">
+        <p class="text-center text-on-surface-variant">© 2024 TourGuide ID. Indonesia's Premier Professional Connector.</p>
+    </div>
+</footer>
+
+<script src="assets/js/app.js?t=1234567890"></script>
+<script>
+// Inline initialization
+document.addEventListener('DOMContentLoaded', async () => {
+    // Wait for API and functions to be available
+    for (let i = 0; i < 50; i++) {
+        if (typeof api !== 'undefined' && typeof loadFeaturedDestinations === 'function') {
+            await loadFeaturedDestinations();
+            await loadTopGuides();
+            return;
+        }
+        await new Promise(r => setTimeout(r, 100));
+    }
+    console.error('Functions not loaded');
+});
+</script>
+<script src="assets/js/beranda.js?t=1234567890"></script>
+</body>
+</html>

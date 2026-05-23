@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TourGuide ID | Login</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#bec8d2",
+              "on-surface-variant": "#3e4850",
+              "primary": "#006591",
+              "background": "#0f172a"
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem",
+              xl: "1rem",
+              full: "9999px"
+            }
+          }
+        }
+      }
+    </script>
+<style>
+  body {
+    font-family: Inter, sans-serif;
+  }
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    line-height: 1;
+    text-transform: none;
+    letter-spacing: normal;
+    word-wrap: normal;
+    white-space: nowrap;
+    direction: ltr;
+  }
+</style>
+</head>
+<body class="relative min-h-screen bg-slate-950 text-white">
+  <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=1920');"></div>
+  <div class="absolute inset-0 bg-black/75"></div>
+  <main class="relative z-10 min-h-screen flex items-center justify-center px-6 py-10">
+    <div class="w-full max-w-5xl">
+      <div class="grid gap-10 lg:grid-cols-[1.4fr_1fr] items-center">
+        <div class="space-y-8 text-center lg:text-left">
+          <div class="inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm text-white/80 backdrop-blur-sm">
+            <span class="material-symbols-outlined">verified_user</span>
+            <span>Akses hanya setelah login atau daftar</span>
+          </div>
+          <div>
+            <h1 class="text-4xl font-bold leading-tight sm:text-5xl">Masuk ke TourGuide ID</h1>
+            <p class="mt-6 max-w-xl text-base text-white/75">Semua fitur web, pemesanan, dan profil hanya tersedia setelah autentikasi. Silakan login atau daftar untuk melanjutkan.</p>
+          </div>
+          <div class="grid gap-4 text-sm text-white/75">
+            <div class="rounded-3xl border border-white/10 bg-white/10 p-5">
+              <strong class="text-white">Masuk</strong> untuk mengakses profil dan pemesanan Anda.
+            </div>
+            <div class="rounded-3xl border border-white/10 bg-white/10 p-5">
+              <strong class="text-white">Daftar</strong> bila Anda belum memiliki akun. Gratis dan cepat.
+            </div>
+          </div>
+        </div>
+        <div id="landing-login-wrap" class="rounded-[40px] bg-white/95 p-8 shadow-2xl backdrop-blur-xl text-slate-900 max-w-3xl mx-auto">
+          <div class="mb-8 rounded-3xl bg-slate-100 p-6 text-center">
+            <h2 class="text-2xl font-semibold text-slate-900">Masuk</h2>
+            <p class="mt-2 text-sm text-slate-600">Akses semua fitur dengan akun Anda. Login sekarang untuk melanjutkan.</p>
+          </div>
+          <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+            <form id="landing-login-form" class="space-y-5">
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2">Email</label>
+                <input type="email" name="email" required class="w-full rounded-3xl border border-slate-200 bg-slate-50 px-5 py-4 outline-none focus:border-primary focus:ring-2 focus:ring-primary/20" placeholder="email@contoh.com" />
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-slate-700 mb-2">Password</label>
+                <input type="password" name="password" required class="w-full rounded-3xl border border-slate-200 bg-slate-50 px-5 py-4 outline-none focus:border-primary focus:ring-2 focus:ring-primary/20" placeholder="Masukkan password" />
+              </div>
+              <div id="landing-login-error" class="text-sm text-red-600 hidden"></div>
+              <button type="submit" class="w-full rounded-3xl bg-primary px-6 py-4 text-white font-semibold hover:opacity-95 transition">Masuk Sekarang</button>
+            </form>
+          </div>
+          <p class="mt-6 text-center text-sm text-slate-600">Belum punya akun? <a href="register.html" class="font-semibold text-primary">Daftar Sekarang</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="assets/js/app.js?v=5"></script>
+</body>
+</html>

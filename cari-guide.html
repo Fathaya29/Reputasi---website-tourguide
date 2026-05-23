@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TourGuide ID - Professional Guide Directory</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline-variant": "#bec8d2",
+                    "on-surface-variant": "#3e4850",
+                    "on-tertiary-container": "#003b26",
+                    "primary-fixed": "#c9e6ff",
+                    "surface": "#f8f9ff",
+                    "surface-container-highest": "#d3e4fe",
+                    "inverse-primary": "#89ceff",
+                    "on-secondary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "surface-tint": "#006591",
+                    "surface-container-low": "#eff4ff",
+                    "error": "#ba1a1a",
+                    "on-background": "#0b1c30",
+                    "on-error": "#ffffff",
+                    "background": "#f8f9ff",
+                    "primary": "#006591",
+                    "inverse-on-surface": "#eaf1ff",
+                    "inverse-surface": "#213145",
+                    "outline": "#6e7881",
+                    "on-secondary-fixed-variant": "#653e00",
+                    "on-secondary-container": "#684000",
+                    "surface-bright": "#f8f9ff",
+                    "primary-fixed-dim": "#89ceff",
+                    "secondary-container": "#fea619",
+                    "on-tertiary-fixed": "#002113",
+                    "primary-container": "#0ea5e9",
+                    "surface-container": "#e5eeff",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#ffddb8",
+                    "tertiary-fixed": "#6ffbbe",
+                    "secondary": "#855300",
+                    "on-primary-fixed": "#001e2f",
+                    "surface-dim": "#cbdbf5",
+                    "secondary-fixed-dim": "#ffb95f",
+                    "on-tertiary-fixed-variant": "#005236",
+                    "on-error-container": "#93000a",
+                    "on-primary-container": "#003751",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#d3e4fe",
+                    "on-primary-fixed-variant": "#004c6e",
+                    "surface-container-high": "#dce9ff",
+                    "tertiary-container": "#00b17b",
+                    "on-secondary-fixed": "#2a1700",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#4edea3",
+                    "tertiary": "#006c49",
+                    "on-surface": "#0b1c30"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "margin-mobile": "20px",
+                    "container-max": "1280px",
+                    "margin-desktop": "40px",
+                    "gutter-mobile": "16px",
+                    "gutter-desktop": "24px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "headline-md": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-sm": ["Inter"],
+                    "label-md": ["Inter"],
+                    "headline-xl": ["Montserrat"],
+                    "label-sm": ["Inter"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "14px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glass-nav {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-on-background/80 glass-nav shadow-sm h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop h-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="explore">explore</span>
+<span class="text-headline-md font-headline-lg text-primary dark:text-primary-fixed tracking-tight">TourGuide ID</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-outline-variant font-body-md hover:text-primary transition-colors" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-md hover:text-primary transition-colors" href="#">Destinasi</a>
+<a class="text-on-surface-variant dark:text-outline-variant font-body-md hover:text-primary transition-colors" href="#">Paket Trip</a>
+<a class="text-primary dark:text-primary-fixed font-bold border-b-2 border-primary dark:border-primary-fixed pb-1" href="#">Tour Guide</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex bg-surface-container rounded-full px-4 py-2 items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-body-md" data-icon="search">search</span>
+<input class="bg-transparent border-none focus:ring-0 text-body-sm w-40" placeholder="Cari pemandu..." type="text"/>
+</div>
+<button class="flex items-center gap-2 hover:opacity-90 transition-opacity duration-200">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="account_circle">account_circle</span>
+<span class="hidden md:block font-label-md">Profile</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Layout -->
+<main class="pt-32 pb-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<!-- Header Section -->
+<header class="mb-12">
+<h1 class="font-headline-xl text-headline-xl text-on-background mb-4">Temukan Pemandu Profesional</h1>
+<p class="text-body-lg text-on-surface-variant max-w-2xl">Jelajahi keindahan Indonesia bersama ahli lokal yang tersertifikasi dan berpengalaman di bidangnya.</p>
+</header>
+<div class="flex flex-col lg:flex-row gap-gutter-desktop">
+<!-- Sidebar Filters -->
+<aside class="w-full lg:w-80 shrink-0">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-sm sticky top-28 border border-outline-variant/30">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="filter_list">filter_list</span>
+<h2 class="font-headline-md text-headline-md">Filter</h2>
+</div>
+<!-- Language Filter -->
+<div class="mb-8">
+<label class="block font-label-md text-on-surface mb-3">Bahasa</label>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md">Indonesia</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md">English</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="rounded border-outline text-primary focus:ring-primary" type="checkbox"/>
+<span class="text-body-md">Mandarin</span>
+</label>
+</div>
+</div>
+<!-- City Filter -->
+<div class="mb-8">
+<label class="block font-label-md text-on-surface mb-3">Kota / Lokasi</label>
+<select class="w-full bg-white border border-outline-variant rounded-lg px-3 py-2 text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+<option>Semua Lokasi</option>
+<option>Bali</option>
+<option>Yogyakarta</option>
+<option>Labuan Bajo</option>
+<option>Raja Ampat</option>
+</select>
+</div>
+<!-- Daily Rate Range -->
+<div class="mb-8">
+<label class="block font-label-md text-on-surface mb-3">Tarif Per Hari</label>
+<input class="w-full h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary" max="2000" min="200" step="100" type="range"/>
+<div class="flex justify-between mt-2 text-label-sm text-on-surface-variant">
+<span>Rp 200rb</span>
+<span>Rp 2jt+</span>
+</div>
+</div>
+<button class="w-full py-3 bg-primary text-on-primary font-label-md rounded-xl hover:opacity-95 transition-opacity active:scale-95 duration-150">
+                        Terapkan Filter
+                    </button>
+</div>
+</aside>
+<!-- Guide Listing Grid -->
+<section class="flex-1">
+<div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-2 gap-gutter-desktop">
+<!-- Guide Card 1 -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 border border-outline-variant/20">
+<div class="relative h-48">
+<img alt="Mountain Trekking" class="w-full h-full object-cover" data-alt="A breathtaking panoramic view of the Indonesian volcanic highlands at sunrise, with soft golden light hitting the mist-covered valleys. The landscape is lush and green, reflecting a professional photography style that emphasizes the exploratory and adventurous spirit of a travel brand. High-end editorial aesthetic with vibrant natural tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGfTsUMlvEtiPcyTXs8DEfZz4-s1bp77CeV4MBwKKoHZ_WZaXwfiCDCapQVsdxvvNshQRHhKcnK6xn3XBmhRYxokoGzYL7wMdPierLPq6YmPr0ZeVZoMRWTHqSpzdnuRHGclYrJ1HW0JSs3CIx0GzRKDu1YGFvoRS_I2iCKLB7FOPOR7uLO3Dvwew4xG6cPJvXlp-Tg6UnlFPjMXZRNsPtpKTlRlHioyvq_2Pv_XqNHfyfZGiy14CZElwTuu2KuOchNS-_X7ZhBLHq"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-body-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-on-surface">4.9</span>
+</div>
+</div>
+<div class="p-6 relative">
+<div class="absolute -top-10 left-6">
+<img alt="Guide Avatar" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-md" data-alt="A professional close-up portrait of a friendly Indonesian male tour guide in his late 20s, wearing high-quality outdoor gear and a welcoming smile. The lighting is bright and natural, set against a blurred tropical background. The image exudes reliability and professional expertise in a modern corporate-travel aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAD-j_q__oUmpA0nWrQvIxiMi4X6z-M6VqkeQ7CUbCR0U1mEyvVpivhB31VP9bQNMrUxtS8Lp5v-c_FCA1z_AeoNwobmiai6D7McmQyNpKvlxyXsi048rrgB7FoSsU3GTpw63jv1Yk-LRXB9smw_Ag7lIipL1CSV-gQsnDxDehPRE6syuu9P5YQllNCI7wGrwr88jhw_rsjrQ75MWEf_Y_EVMpeufArsIJRaKN3j8EQvevAS2wEnONVXOSpjSV7XfvQbHAxi5_owesw"/>
+</div>
+<div class="pt-12 mb-4">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-background">Budi Santoso</h3>
+<div class="flex items-center gap-1 bg-tertiary/10 px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm text-tertiary">Certified</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-body-sm mb-4">
+<span class="material-symbols-outlined text-body-sm" data-icon="location_on">location_on</span>
+<span>Yogyakarta, Jawa Tengah</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">Hiking</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">History</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">English</span>
+</div>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-outline-variant/30">
+<div>
+<span class="text-label-sm text-on-surface-variant block">Mulai dari</span>
+<span class="font-headline-md text-primary">Rp 450.000<span class="text-body-sm font-normal text-on-surface-variant">/hari</span></span>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-3 rounded-xl font-label-md hover:opacity-90 active:scale-95 transition-all">
+                                        Book Now
+                                    </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Guide Card 2 -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 border border-outline-variant/20">
+<div class="relative h-48">
+<img alt="Bali Temple" class="w-full h-full object-cover" data-alt="An artistic composition of a traditional Balinese temple gateway framing a serene sunrise over the ocean. The lighting is soft and ethereal, with deep oranges and purples reflecting off the water. The visual style is premium and editorial, capturing the spiritual and cultural depth of Indonesian travel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhxlQvJxVAGV2N0hIQz0zVx-4sRtvu_v5c9iLQp6gzBAkX8WLqv6RbRweE36zz2Nlt2TWVfoVM8z50IOiYP-n8diJJAsTIV0_-NlYwIUHq_H_3elHhFkiqanj-HEtOeH9PTttrfWu9QHmJzG5OhT6LK6eJmBusvzWe07CnLV1UrzdBknNIoC8dN87ECWI9WF4rUElGFKLzz2y6mfiiT0pyc772PmNp294GtP44ZHKGS94kTiQTNeVYmoi5lHgPlRUCU6agdGAFwBdW"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-body-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-on-surface">5.0</span>
+</div>
+</div>
+<div class="p-6 relative">
+<div class="absolute -top-10 left-6">
+<img alt="Guide Avatar" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-md" data-alt="A professional and warm portrait of a female Indonesian tour guide in her early 30s. She is dressed in stylish but practical travel attire, looking directly at the camera with a confident and helpful expression. High-key studio lighting with a soft outdoor background, maintaining the professional marketplace aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALV2wTWqm1pFnOnRmFWrHKFVIataxuk6b3eSlmGMd2Ylg-00-ibnnxWVfhIqhe_w1U8CQmQuVL_PTbc6Su6NGa3WRbvZ9UvLLJu8Wv-_EoEmau1b35DLEHPeL8VxaHUnE3__3stNX3LBRHgZdxLjpISaCu1IZEFC7V556ihmqHydZzR4iY3NdyZALBX0P-yGilPi6or0pPYdUj8yuVEwsw4GBnSR9lZk1pFOOSm-g3WxWvEjmHRnns5FWQDos3n_RLWFwpIo59c5xV"/>
+</div>
+<div class="pt-12 mb-4">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-background">Siti Aminah</h3>
+<div class="flex items-center gap-1 bg-tertiary/10 px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm text-tertiary">Certified</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-body-sm mb-4">
+<span class="material-symbols-outlined text-body-sm" data-icon="location_on">location_on</span>
+<span>Ubud, Bali</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">Cultural Tour</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">Gastronomy</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">Mandarin</span>
+</div>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-outline-variant/30">
+<div>
+<span class="text-label-sm text-on-surface-variant block">Mulai dari</span>
+<span class="font-headline-md text-primary">Rp 600.000<span class="text-body-sm font-normal text-on-surface-variant">/hari</span></span>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-3 rounded-xl font-label-md hover:opacity-90 active:scale-95 transition-all">
+                                        Book Now
+                                    </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Guide Card 3 -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 border border-outline-variant/20">
+<div class="relative h-48">
+<img alt="Scuba Diving" class="w-full h-full object-cover" data-alt="A stunning underwater photography shot of vibrant coral reefs in Labuan Bajo, with sunlight piercing through the crystal clear turquoise water. Divers are visible in the distance, adding a sense of scale and adventure. The image is bright, high-contrast, and professional, representing high-end marine tourism in Indonesia." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCsn-V3ZO4Di9I6GaT3PpxvOSrtWVMox3VIbbiOcbwgb8o3Pa2xF0UpRDVK23nK1me0G04vZVQMWM8tQ-pmbYIAwA4k_NkTdJmaY33mexL_DIdOiNCEW8I2O6K90oHDQZ3Uw3Ta8NmtDBquoSN8CTrA1tBOY4ohxiLv3IaoQNobOtocgBuzYWrRaruoToQKxI7BJ3uX6KORPW9lNZDJ2sSmJaMk3iZFZ09BzG_IgAQi9eZ-JG-qSBgH7JC_M8tMrNCnFOuFy5oPgSix"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-body-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-on-surface">4.8</span>
+</div>
+</div>
+<div class="p-6 relative">
+<div class="absolute -top-10 left-6">
+<img alt="Guide Avatar" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-md" data-alt="A portrait of an experienced male Indonesian dive instructor and guide. He is wearing professional diving gear around his neck, looking into the distance with a steady, reliable gaze. The setting is a bright tropical harbor at sunset. The lighting is dramatic yet clear, highlighting his professional certification and reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJe2Yj_TvXKUe74enYESaSWmsXD8ub5vnI40IhrC71UadlUGj7fIxrCx4vZdhyxBMM8412JxC0n4OkJGV9FQdKA3wSu95bc1d-KQewDKWejTRKBxGF9iCZ4IBolgytW8-pSNyTfoZXjSXsp6YBWxIBnJBGinMRvqoqBPKjCFi_KTkIlANo6uWYuCNazc1Ng9SCIcev_yKXIzPMheqtgYCgwapNuzaIyijlCl98IWBUjqNkmswKKefkC_Ki5FLpefn5O7f_r4y4g-YV"/>
+</div>
+<div class="pt-12 mb-4">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-background">Andi Wijaya</h3>
+<div class="flex items-center gap-1 bg-tertiary/10 px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm text-tertiary">Certified</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-body-sm mb-4">
+<span class="material-symbols-outlined text-body-sm" data-icon="location_on">location_on</span>
+<span>Labuan Bajo, NTT</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">Diving</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">Island Hopping</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">English</span>
+</div>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-outline-variant/30">
+<div>
+<span class="text-label-sm text-on-surface-variant block">Mulai dari</span>
+<span class="font-headline-md text-primary">Rp 850.000<span class="text-body-sm font-normal text-on-surface-variant">/hari</span></span>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-3 rounded-xl font-label-md hover:opacity-90 active:scale-95 transition-all">
+                                        Book Now
+                                    </button>
+</div>
+</div>
+</div>
+</article>
+<!-- Guide Card 4 -->
+<article class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow duration-300 border border-outline-variant/20">
+<div class="relative h-48">
+<img alt="City Night" class="w-full h-full object-cover" data-alt="A modern urban landscape of Jakarta's business district at night, with glowing skyscrapers and moving traffic lights creating colorful streaks. The aesthetic is sleek, corporate, and modern, showing the urban exploratory side of the travel brand. High-contrast lighting with deep blues and bright neon accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRnAtQ4iAOxJTatVlqsACTnseEfblQwbXpeOU0QsbGoI5FjU4dB_iNRtcHSoIc6OzkaJQTgOPMf9-6QnR14CcIg2Hz1NAOfzvV8kjXy5wXJUMEdRDARCGF7wSa9wOlu6F_MgtiIR7CBJdjD4qUMyrPnvX6EtfR_MMRJMd7jsIFCoXvTQY7Z1PCOJ1rSGGYKOgq8OlW6uL1T_VD1cWhj-TkGGh1POKtQ5OVnSY99u7sLoUyHOfqquqs_Uagy0_hZmgsJeK22rnFKQD9"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-secondary-container text-body-sm" data-icon="star" data-weight="fill" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-on-surface">4.7</span>
+</div>
+</div>
+<div class="p-6 relative">
+<div class="absolute -top-10 left-6">
+<img alt="Guide Avatar" class="w-20 h-20 rounded-full border-4 border-white object-cover shadow-md" data-alt="A professional portrait of an Indonesian female city tour guide. She is wearing a modern batik-print blouse and a headset, smiling warmly as if ready to share stories of the city. The background shows a modern, clean urban environment in daylight. Professional, corporate, yet approachable aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuASkAccXQZ_LuHtblYDDdUqSjke7qLHP6cPT87P03uKqvMe3xHqrEn88Rg4Wh372sS9vMwpAsYZ6rqJW0xaLYq6_VbhYfS_L-j-3S5m8pHnWoWNzcb-sG6uKLDehFGeNqbebSxaTAwYMWvSCd57T6ZY_nxe3o8JkFjyezNlNvW19ao6ITiO2rviGG1_rtrZf2ZNavrYEft9wWOXTi57DIgzm447WFUbvZ84GOZnz0i0ndAoxoPcwe7o0BYdapp5Q93Iq76roLMxJQR3"/>
+</div>
+<div class="pt-12 mb-4">
+<div class="flex items-center justify-between mb-1">
+<h3 class="font-headline-md text-headline-md text-on-background">Maya Kartika</h3>
+<div class="flex items-center gap-1 bg-tertiary/10 px-2 py-1 rounded-lg">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="verified" data-weight="fill" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm text-tertiary">Certified</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-body-sm mb-4">
+<span class="material-symbols-outlined text-body-sm" data-icon="location_on">location_on</span>
+<span>Jakarta Pusat</span>
+</div>
+<div class="flex flex-wrap gap-2 mb-6">
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">City Tour</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">Photography</span>
+<span class="bg-primary-container/20 text-on-primary-container px-3 py-1 rounded-full text-label-sm font-label-sm">Japanese</span>
+</div>
+<div class="flex items-center justify-between mt-auto pt-4 border-t border-outline-variant/30">
+<div>
+<span class="text-label-sm text-on-surface-variant block">Mulai dari</span>
+<span class="font-headline-md text-primary">Rp 400.000<span class="text-body-sm font-normal text-on-surface-variant">/hari</span></span>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-3 rounded-xl font-label-md hover:opacity-90 active:scale-95 transition-all">
+                                        Book Now
+                                    </button>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-12 flex justify-center items-center gap-2">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-primary text-on-primary font-label-md">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant hover:bg-surface-container transition-colors font-label-md">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant hover:bg-surface-container transition-colors font-label-md">3</button>
+<span class="px-2">...</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg border border-outline-variant hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</section>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-highest dark:bg-inverse-surface mt-24">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop">
+<div class="md:col-span-1">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="explore">explore</span>
+<span class="text-headline-md font-headline-lg text-primary dark:text-primary-fixed">TourGuide ID</span>
+</div>
+<p class="text-body-sm text-on-surface-variant mb-6 leading-relaxed">
+                    Menghubungkan petualang dengan keahlian lokal terbaik di seluruh nusantara. Kami menjamin kualitas dan keamanan setiap perjalanan Anda.
+                </p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="facebook">social_leaderboard</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="photo_camera">photo_camera</span></a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined" data-icon="alternate_email">alternate_email</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-headline-md text-label-md text-on-surface mb-6">Layanan</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-body-sm" href="#">Tentang Kami</a></li>
+<li><a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-body-sm" href="#">Destinasi</a></li>
+<li><a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-body-sm" href="#">Paket Trip</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-label-md text-on-surface mb-6">Informasi</h4>
+<ul class="space-y-4">
+<li><a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-body-sm" href="#">Panduan</a></li>
+<li><a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-body-sm" href="#">Syarat &amp; Ketentuan</a></li>
+<li><a class="text-on-surface-variant dark:text-outline-variant hover:text-primary transition-colors text-body-sm" href="#">Kebijakan Privasi</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-label-md text-on-surface mb-6">Hubungi Kami</h4>
+<p class="text-body-sm text-on-surface-variant mb-4">Punya pertanyaan seputar layanan kami? Hubungi tim dukungan pelanggan 24/7 kami.</p>
+<button class="bg-primary text-on-primary w-full py-3 rounded-xl font-label-md hover:opacity-90 transition-all focus:ring-2 focus:ring-primary">
+                    Chat Support
+                </button>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 border-t border-outline-variant/30">
+<p class="text-label-sm text-on-surface-variant text-center md:text-left">
+                © 2024 TourGuide ID. Indonesia's Premier Professional Connector.
+            </p>
+</div>
+</footer>
+<script src="assets/js/app.js?v=4"></script>
+<script src="assets/js/cari-guide.js?v=4"></script>
+</body></html>
